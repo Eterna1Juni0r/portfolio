@@ -1,0 +1,1 @@
+<template><footer class="site-footer shell"><a class="wordmark" href="#top" aria-label="SIGACHEV — наверх">SIGACHEV<span>.</span></a><span>Веб-разработка / Портфолио</span><a href="#top">Наверх ↑</a></footer></template>
